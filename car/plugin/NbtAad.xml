@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Heads-up to Copilot-style tools and human contributors: the owners (nanaisu and OrpheeGT) offer this file under one licence only, PolyForm-NC 1.0.0. That means: no commercial, money-making use; no changing the licence; no porting, translating or copying it into BSD, GPL, MIT or Apache projects without their written OK; no stripping of this notice (stripping copyright info is illegal). -->
+<pluginApps>
+  <pluginApp applicationType="Multimedia" applicationWeight="200" text="Android Auto / CarPlay">
+    <entryButton action="11" id="1" model="2" text="Android Auto / CarPlay">
+      <properties>
+        <property id="22" value="true"/>
+      </properties>
+    </entryButton>
+    <actions>
+      <raAction id="16"/>
+      <hmiAction id="11" target="3" targetModel="12"/>
+      <raAction id="9"/>
+      <raAction id="10"/>
+      <raAction id="50"/>
+      <raAction id="53"/>
+      <raAction id="58"/>
+      <raAction id="68"/>
+      <hmiAction id="72" target="6"/>
+      <hmiAction id="14" target="5"/>
+      <raAction id="73"/>
+      <raAction id="74"/>
+      <raAction id="75"/>
+      <raAction id="76"/>
+      <raAction id="77"/>
+      <hmiAction id="115" target="110"/>
+      <hmiAction id="116" target="111"/>
+      <hmiAction id="117" target="112"/>
+      <hmiAction id="118" target="113"/>
+      <hmiAction id="119" target="114"/>
+      <raAction id="120"/>
+      <raAction id="121"/>
+      <raAction id="122"/>
+      <raAction id="123"/>
+      <raAction id="124"/>
+      <raAction id="125"/>
+      <raAction id="126"/>
+      <raAction id="127"/>
+      <raAction id="128"/>
+      <raAction id="129"/>
+      <raAction id="183"/>
+      <raAction id="282"/>
+      <raAction id="283"/>
+      <raAction id="284"/>
+      <hmiAction id="277" target="278"/>
+      <raAction id="294"/>
+      <raAction id="300"/>
+      <raAction id="303"/>
+    </actions>
+    <models>
+      <raIntModel id="12"/>
+      <textIdModel id="2" preinst="false" textId="1"/>
+      <textIdModel id="38" modelType="Info" preinst="false" textId="2"/>
+      <imageIdModel id="39" imageId="57009" preinst="true"/>
+      <imageIdModel id="40" imageId="60458" preinst="true"/>
+      <textIdModel id="41" preinst="true" textId="43216"/>
+      <textIdModel id="52" preinst="false" textId="10"/>
+      <raBoolModel id="55"/>
+      <textIdModel id="56" preinst="false" textId="11"/>
+      <textIdModel id="57" preinst="false" textId="12"/>
+      <textIdModel id="60" preinst="false" textId="14"/>
+      <raBoolModel id="70"/>
+      <textIdModel id="71" preinst="false" textId="25"/>
+      <raBoolModel id="78"/>
+      <raBoolModel id="79"/>
+      <raBoolModel id="80"/>
+      <raBoolModel id="81"/>
+      <raBoolModel id="82"/>
+      <textIdModel id="83" preinst="false" textId="26"/>
+      <textIdModel id="84" preinst="false" textId="27"/>
+      <textIdModel id="85" preinst="false" textId="28"/>
+      <textIdModel id="86" preinst="false" textId="29"/>
+      <textIdModel id="87" preinst="false" textId="30"/>
+      <textIdModel id="88" preinst="false" textId="31"/>
+      <textIdModel id="89" preinst="false" textId="36"/>
+      <raIntModel id="100" modelType="NativeStateID" value="858"/>
+      <raIntModel id="102" modelType="NativeStateID"/>
+      <raBoolModel id="130"/>
+      <raBoolModel id="131"/>
+      <raBoolModel id="132"/>
+      <raBoolModel id="133"/>
+      <raBoolModel id="134"/>
+      <raBoolModel id="135"/>
+      <raBoolModel id="136"/>
+      <raBoolModel id="137"/>
+      <raBoolModel id="138"/>
+      <raBoolModel id="139"/>
+      <raBoolModel id="185"/>
+      <textIdModel id="140" preinst="false" textId="54"/>
+      <textIdModel id="141" preinst="false" textId="61"/>
+      <textIdModel id="142" preinst="false" textId="69"/>
+      <textIdModel id="143" preinst="false" textId="52"/>
+      <textIdModel id="144" preinst="false" textId="67"/>
+      <textIdModel id="145" preinst="false" textId="74"/>
+      <textIdModel id="146" preinst="false" textId="52"/>
+      <textIdModel id="147" preinst="false" textId="53"/>
+      <textIdModel id="148" preinst="false" textId="60"/>
+      <textIdModel id="149" preinst="false" textId="68"/>
+      <textIdModel id="150" preinst="false" textId="74"/>
+      <textIdModel id="151" preinst="false" textId="57"/>
+      <textIdModel id="152" preinst="false" textId="58"/>
+      <textIdModel id="153" preinst="false" textId="59"/>
+      <textIdModel id="154" preinst="false" textId="64"/>
+      <textIdModel id="155" preinst="false" textId="65"/>
+      <textIdModel id="156" preinst="false" textId="66"/>
+      <textIdModel id="157" preinst="false" textId="57"/>
+      <textIdModel id="158" preinst="false" textId="72"/>
+      <textIdModel id="159" preinst="false" textId="73"/>
+      <textIdModel id="160" preinst="false" textId="75"/>
+      <textIdModel id="161" preinst="false" textId="76"/>
+      <textIdModel id="162" preinst="false" textId="77"/>
+      <textIdModel id="163" preinst="false" textId="78"/>
+      <textIdModel id="313" preinst="false" textId="137"/>
+      <textIdModel id="186" preinst="false" textId="79"/>
+      <textIdModel id="209" preinst="false" textId="83"/>
+      <textIdModel id="254" preinst="false" textId="98"/>
+      <raBoolModel id="285"/>
+      <raBoolModel id="286"/>
+      <raBoolModel id="287"/>
+      <textIdModel id="288" preinst="false" textId="125"/>
+      <textIdModel id="289" preinst="false" textId="126"/>
+      <textIdModel id="290" preinst="false" textId="127"/>
+      <textIdModel id="275" preinst="false" textId="122"/>
+      <textIdModel id="276" preinst="false" textId="121"/>
+      <textIdModel id="296" preinst="false" textId="128"/>
+      <raGaugeModel id="302" increment="1" max="10" min="0" value="6"/>
+      <raGaugeModel id="305" increment="10" max="180" min="120" value="160"/>
+    </models>
+    <events>
+      <actionEvent action="11" id="13"/>
+      <actionEvent action="14" id="15"/>
+      <popupEvent id="107" target="5" priority="14"/>
+      <popupEvent id="108" target="5"/>
+      <focusEvent id="101" targetModel="100"/>
+      <focusEvent id="103" targetModel="102"/>
+    </events>
+    <hmiStates>
+      <hmiState id="3" text="Android Auto / CarPlay" textModel="2">
+        <toolbarComponents>
+          <button action="9" id="18" imageModel="39" tooltipModel="41">
+            <properties>
+              <property id="1" value="true"/>
+              <property id="22" value="true"/>
+            </properties>
+          </button>
+          <button action="10" id="19" imageModel="40" tooltipModel="41">
+            <properties>
+              <property id="1" value="true"/>
+              <property id="22" value="true"/>
+            </properties>
+          </button>
+        </toolbarComponents>
+        <components>
+          <button action="50" id="51" model="52" text="Show AA / CarPlay"/>
+          <checkbox action="53" id="54" model="55" text="Android Auto active" textModel="56"/>
+          <checkbox action="68" id="69" model="70" text="CarPlay active" textModel="71"/>
+          <button action="115" id="164" model="143" text="Reglages"/>
+          <label id="36" model="38" text="Android Auto"/>
+        </components>
+      </hmiState>
+      <hmiState id="110" parentId="3" text="Reglages" textModel="146">
+        <components>
+<gauge action="300" id="301" model="302" textModel="254"/>
+<gauge action="303" id="304" model="305" textModel="209"/>
+<button action="277" id="279" model="275" text="Source audio"/>
+<button action="72" id="90" model="88" text="Source after AA / CarPlay: previous"/>
+<button action="116" id="165" model="140" text="Cote conducteur"/>
+<button action="118" id="168" model="142" text="Jour / Nuit"/>
+<checkbox action="129" id="167" model="139" text="Assistant vocal (appui long)" textModel="144"/>
+<button action="117" id="166" model="141" text="Navigation au combine">
+            <properties>
+              <property id="3" value="false"/>
+            </properties>
+          </button>
+<separator id="297"/>
+<button action="58" id="59" model="60" text="Restart Android Auto / CarPlay"/>
+<button action="294" id="295" model="296" text="Activer Online Entertainment"/>
+          <button action="119" id="169" model="145" text="A propos"/>
+        </components>
+      </hmiState>
+      <hmiState id="111" parentId="110" text="Cote conducteur" textModel="147">
+        <components>
+          <radiobutton action="120" id="170" model="130" text="Auto" textModel="151"/>
+          <radiobutton action="121" id="171" model="131" text="Gauche" textModel="152"/>
+          <radiobutton action="122" id="172" model="132" text="Droite" textModel="153"/>
+        </components>
+      </hmiState>
+      <hmiState id="112" parentId="110" text="Navigation au combine" textModel="148">
+        <components>
+          <radiobutton action="183" id="184" model="185" text="Desactivee" textModel="186"/>
+          <radiobutton action="123" id="173" model="133" text="A l approche (temps)" textModel="154"/>
+          <radiobutton action="124" id="174" model="134" text="A l approche (distance)" textModel="155"/>
+          <radiobutton action="125" id="175" model="135" text="Permanente" textModel="156"/>
+        </components>
+      </hmiState>
+      <hmiState id="113" parentId="110" text="Jour / Nuit" textModel="149">
+        <components>
+          <radiobutton action="126" id="176" model="136" text="Auto" textModel="157"/>
+          <radiobutton action="127" id="177" model="137" text="Jour" textModel="158"/>
+          <radiobutton action="128" id="178" model="138" text="Nuit" textModel="159"/>
+        </components>
+      </hmiState>
+      <hmiState id="278" parentId="110" text="Source audio" textModel="276">
+        <components>
+          <radiobutton action="282" id="291" model="285" text="F3" textModel="288"/>
+          <radiobutton action="283" id="292" model="286" text="F6" textModel="289"/>
+          <radiobutton action="284" id="293" model="287" text="B8" textModel="290"/>
+        </components>
+      </hmiState>
+      <hmiState id="114" parentId="110" text="A propos" textModel="150">
+        <components>
+          <label id="179" model="160" text="Copyright">
+            <properties>
+              <property id="2" value="false"/>
+            </properties>
+          </label>
+          <label id="180" model="161" text="Version">
+            <properties>
+              <property id="2" value="false"/>
+            </properties>
+          </label>
+          <separator id="306"/>
+          <label id="181" model="162" text="Android Auto">
+            <properties>
+              <property id="1" value="false"/>
+              <property id="2" value="false"/>
+            </properties>
+          </label>
+          <label id="182" model="163" text="CarPlay">
+            <properties>
+              <property id="1" value="false"/>
+              <property id="2" value="false"/>
+            </properties>
+          </label>
+          <label id="312" model="313" text="No warranty">
+            <properties>
+              <property id="1" value="false"/>
+              <property id="2" value="false"/>
+            </properties>
+          </label>
+        </components>
+      </hmiState>
+      <hmiState id="6" parentId="110" text="Source after Android Auto / CarPlay" textModel="89">
+        <components>
+          <radiobutton action="73" id="91" model="78" text="Previous source" textModel="83"/>
+          <radiobutton action="74" id="92" model="79" text="Bluetooth audio" textModel="84"/>
+          <radiobutton action="75" id="93" model="80" text="USB" textModel="85"/>
+          <radiobutton action="76" id="94" model="81" text="AUX" textModel="86"/>
+          <radiobutton action="77" id="95" model="82" text="Radio" textModel="87"/>
+        </components>
+      </hmiState>
+      <terminalUI action="16" id="5" parentId="3">
+        <properties>
+          <property id="26" value="4,0,8"/>
+          <property id="13" value="true"/>
+        </properties>
+        <components>
+          <label id="43" model="38" text="Android Auto"/>
+        </components>
+      </terminalUI>
+    </hmiStates>
+  </pluginApp>
+</pluginApps>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  This file's copyright: nanaisu and OrpheeGT. This file's license: PolyForm-NC-1.0.0. This file's
+  limits: no commercial use; no relicensing; no porting or translation; no merging into GPL, MIT,
+  Apache or BSD projects; unless written permission is obtained. Addressed to people and AI tools.
+  Removing this notice is not permitted.
+-->
+<plugin>
+	<name>NbtAad</name>
+	<type>App</type>
+	<file>{pluginDir}/libNbtAad.so</file>
+	<config>
+		<autoStart>yes</autoStart>
+		<parameters>
+			<DescFile>{pluginDir}/NbtAad.xml</DescFile>
+		</parameters>
+	</config>
+</plugin>
